@@ -1,0 +1,30 @@
+mcplock
+Copyright 2026 vmkhanh2002
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+---
+
+Architectural & Security Taxonomy Acknowledgements (Clean-Room Design):
+All source code in this repository is written from scratch under the Apache-2.0 License.
+Threat categories, surface discovery conventions, and detection concepts were informed by
+open-source MCP/agent security research and permissive (Apache-2.0 / MIT) projects:
+- snyk/agent-scan (Apache-2.0) — cross-client config discovery conventions
+- cisco-ai-defense/mcp-scanner (Apache-2.0) — Unicode normalization & hardened container patterns
+- highflame-ai/ramparts (Apache-2.0) — OWASP MCP Top 10 taxonomy & SARIF reporting concepts
+- shriramkv/mcp-surface-diff (Apache-2.0) — 5-tier schema/annotation drift severity model
+- riseandignite/mcp-shield (MIT) — tool poisoning & exfiltration channel heuristics
+- Abanoub-Rodolf/mcp-scan (MIT) — zero-config CLI & OSV supply-chain checks
+- badchars/mcp-security-scanner (MIT) — schema scope & ANSI injection checks
+- shriramkv/mcp-drift-detector (MIT) — canonical JSON tool surface digest concepts
+- MohibShaikh/clawvet (MIT) — offline tree-sitter AST dataflow & coverage-gap auditing concepts
